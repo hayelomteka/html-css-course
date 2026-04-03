@@ -1,0 +1,131 @@
+<style>
+  .pagination {
+    display: flex;
+    gap: 5px;
+  }
+
+  .pagination a {
+    padding: 8px 12px;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    color: black;
+    border-radius: 4px;
+  }
+
+  .pagination a:hover {
+    background-color: #f0f0f0;
+  }
+
+  .pagination a.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+  }
+
+  .Stretch-btn {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    font-weight: bolder;
+    font-size: 14;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+  }
+
+  .Stretch-btn:hover {
+    padding: 15px 30px; /* increases size */
+  }
+  .shadow-btn {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #6a99cc;
+    color: white;
+    border: none;
+    box-shadow: 0 5px 0 #8cb8e7;
+    cursor: pointer;
+    transition: all 0.1s ease;
+  }
+
+  .shadow-btn:active {
+    box-shadow: 0 2px 0 #0056b3;
+    transform: translateY(3px);
+  }
+  .box {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    margin-top: 10px;
+    margin: 20px;
+    padding: 20px;
+    font-weight: bolder;
+    font-size: 14;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+  }
+  .box:hover {
+    background-color: #2c73be;
+    padding: 10px 20px;
+  }
+  .tahoma {
+    font-family: Tahoma;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  .deals {
+    font-family: Arial;
+    font-size: 24px;
+  }
+  .sales {
+    font-family: Arial;
+    color: red;
+  }
+  .big {
+    color: black;
+  }
+  .pro {
+    font-family: Verdana;
+  }
+  .get-btn {
+    background-color: green;
+    color: white;
+    height: 40px;
+    width: 100px;
+    border-radius: 5px;
+  }
+</style>
+
+<div class="pagination">
+  <a href="#">Back</a>
+  <a href="#">1</a>
+  <a href="#" class="active">2</a>
+  <a href="#">3</a>
+  <a href="#">4</a>
+  <a href="#">Next</a>
+</div>
+<div>
+  <button class="Stretch-btn">Stretch</button>
+</div>
+<div>
+  <button class="shadow-btn">Shadow</button>
+</div>
+<div>
+  <button class="box">One</button>
+  <button class="box">Two</button>
+  <button class="box">Three</button>
+  <button class="box">Four</button>
+</div>
+<p class="tahoma">This is Tahoma Font</p>
+
+<p class="sales">
+  <strong class="big"> Biggest Deals of the Year</strong><br />Sales end Tuesday
+</p>
+<div>
+  <p class="pro"><strong>HTML CSS COURSE</strong><br />Beginner to Pro</p>
+  <p class="pro">
+    In this course, we'll learn the skills you need to become a developer.
+  </p>
+  <button class="get-btn">Get Started</button>
+</div>

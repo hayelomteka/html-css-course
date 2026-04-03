@@ -1,0 +1,73 @@
+{
+  "workbench.colorTheme": "Night Owl",
+  "editor.fontSize": 14,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "name": "HTML Tags",
+        "scope": "entity.name.tag",
+        "settings": { "foreground": "#569CD6" } // <div
+      },
+      {
+        "name": "HTML Attributes",
+        "scope": "entity.other.attribute-name",
+        "settings": { "foreground": "#9CDCFE" } // style
+      },
+      {
+        "name": "CSS Properties",
+        "scope": "support.type.property-name.css",
+        "settings": { "foreground": "#d18227" } // background-color, height, width
+      },
+      {
+        "name": "CSS Values",
+        "scope": "support.constant.property-value.css",
+        "settings": { "foreground": "#CE9178" } // lightblue
+      },
+      {
+        "name": "Numbers",
+        "scope": "constant.numeric",
+        "settings": { "foreground": "#B5CEA8" } // 200
+      },
+      {
+        "name": "Functions / Variables",
+        "scope": "variable",
+        "settings": { "foreground": "#DCDCAA" }
+      },
+      {
+        "name": "Closing Tag Bracket",
+        "scope": "punctuation.definition.tag.end.html",
+        "settings": { "foreground": "#9CDCFE" } // >
+      }
+    ]
+  },
+
+  "highlight.regexes": {
+    "(px)": {
+      "filterLanguageRegex": "html|css",
+      "decorations": [{ "color": "#FF0000" }] // px units
+    },
+    "(:)": {
+      "filterLanguageRegex": "html|css",
+      "decorations": [{ "color": "#FFFFFF" }] // colon
+    },
+    "(;)": {
+      "filterLanguageRegex": "html|css",
+      "decorations": [{ "color": "#FFFFFF" }] // semicolon
+    },
+    "\\bheight\\b": {
+      "filterLanguageRegex": "html|css",
+      "decorations": [{ "color": "#4EC9B0" }] // height
+    },
+    "\\bwidth\\b": {
+      "filterLanguageRegex": "html|css",
+      "decorations": [{ "color": "#4EC9B0" }] // width
+    },
+    "\\blightblue\\b": {
+      "filterLanguageRegex": "html|css",
+      "decorations": [{ "color": "#CE9178" }] // lightblue
+    }
+  }
+}
