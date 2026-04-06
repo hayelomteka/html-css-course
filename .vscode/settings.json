@@ -1,20 +1,20 @@
 {
-  "workbench.colorTheme": "Night Owl",
+  "workbench.colorTheme": "Dark Modern",
   "editor.fontSize": 14,
   "editor.tabSize": 2,
-  "editor.wordWrap": "on",
+  "editor.wordWrap": "off",
 
   "editor.tokenColorCustomizations": {
     "textMateRules": [
       {
         "name": "HTML Tags",
         "scope": "entity.name.tag",
-        "settings": { "foreground": "#569CD6" } // <div
+        "settings": { "foreground": "#52a9f0" } // <div
       },
       {
         "name": "HTML Attributes",
         "scope": "entity.other.attribute-name",
-        "settings": { "foreground": "#9CDCFE" } // style
+        "settings": { "foreground": "#c9dee9" } // style
       },
       {
         "name": "CSS Properties",
@@ -39,7 +39,7 @@
       {
         "name": "Closing Tag Bracket",
         "scope": "punctuation.definition.tag.end.html",
-        "settings": { "foreground": "#9CDCFE" } // >
+        "settings": { "foreground": "#c5e66b" } // >
       }
     ]
   },
